@@ -3,6 +3,7 @@ import Navbar from "../Component/Navbar";
 import Banner from "../Component/Banner";
 import Brand from "../Component/Brand";
 import Collection from "../Component/Collection";
+import Choose from "../Component/Choose";
 
 
 const Home = () => {
@@ -14,6 +15,7 @@ const Home = () => {
       </div>
       <Brand/>
       <Collection/>
+      <Choose/>
     </div>
   );
 };
