@@ -11,8 +11,7 @@ const Countdown = ({ onTimeChange,className }) => {
 
   useEffect(() => {
   
-    const endDate = new Date();
-    endDate.setDate(endDate.getDate() + 78);
+   const endDate = new Date("2026-10-27T00:00:00");
 
     const updateCountdown = () => {
       const now = new Date();

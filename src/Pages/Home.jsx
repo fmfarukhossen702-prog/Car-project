@@ -4,6 +4,9 @@ import Banner from "../Component/Banner";
 import Brand from "../Component/Brand";
 import Collection from "../Component/Collection";
 import Choose from "../Component/Choose";
+import Services from "../Component/Services";
+import Customer from "../Component/Customer";
+import Footer from "../Component/Footer";
 
 
 const Home = () => {
@@ -16,6 +19,9 @@ const Home = () => {
       <Brand/>
       <Collection/>
       <Choose/>
+      <Services/>
+      <Customer/>
+      <Footer/>
     </div>
   );
 };

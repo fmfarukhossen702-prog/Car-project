@@ -23,6 +23,7 @@ const CollectionCard = ({
         <h5 className=" font-semibold text-xl "> {title} </h5>
         <div className="flex py-3.5 ">
           <h3 className=" font-extrabold text-[32px] ">{countdown.days}</h3>
+
           <p className=" font-semibold text-[#00000052] "></p>
           <span className=" mt-4"> /day </span>
         </div>
@@ -30,9 +31,10 @@ const CollectionCard = ({
           <div className="flex flex-col justify-center   gap-1  items-center w-9 pl-3">
             <div>
               <img src={time} alt="" />
-            </div>  
+            </div>
             <p className=" text-[14px]  font-medium text-black  ">
               {countdown.hours}:{countdown.minutes}:{countdown.seconds}
+              
             </p>
           </div>
           <div className="flex flex-col justify-center   gap-1 items-center ">
